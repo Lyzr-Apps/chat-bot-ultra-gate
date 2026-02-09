@@ -1,0 +1,27 @@
+{
+  "agent_name": "Chat Agent",
+  "agent_id": "698a720e2b84b796d8c37f48",
+  "test_input": "Hi there! What can you help me with today?",
+  "response": {
+    "status": "success",
+    "result": {
+      "summary": "Offered general assistance and outlined support capabilities.",
+      "data": {
+        "message": "Hello! I can help answer questions, provide information on a wide range of topics, assist with research, or just have a friendly chat. Let me know what you need help with today!",
+        "topic": "general assistance"
+      }
+    },
+    "metadata": {
+      "agent_name": "Chat Agent",
+      "timestamp": "2023-06-13T16:37:00Z"
+    }
+  },
+  "field_types": {
+    "result.summary": "string",
+    "result.data": "object",
+    "result.data.message": "string",
+    "result.data.topic": "string"
+  },
+  "status": "passed",
+  "timestamp": "2026-02-09T00:00:00.000Z"
+}

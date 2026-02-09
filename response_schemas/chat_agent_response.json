@@ -1,0 +1,51 @@
+{
+  "agent_name": "Chat Agent",
+  "agent_id": "698a720e2b84b796d8c37f48",
+  "agent_purpose": "Conversational assistant that responds to user messages in a helpful, friendly manner",
+  "description": "Chat Agent returns a conversational response with a summary string and a data object containing a message (the main reply text) and a topic classification string.",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "summary": "string",
+      "data": {
+        "message": "string",
+        "topic": "string"
+      }
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "summary": "Sample response provided for user reference.",
+      "data": {
+        "message": "Hello! Here\u2019s a sample response as requested. If you have a specific question or topic in mind, feel free to ask and I\u2019ll be glad to help!",
+        "topic": "sample response"
+      }
+    },
+    "metadata": {
+      "agent_name": "Chat Agent",
+      "timestamp": "2024-06-13T03:38:11Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-09T23:48:27.712188",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "summary": "Sample response provided for user reference.",
+      "data": {
+        "message": "Hello! Here\u2019s a sample response as requested. If you have a specific question or topic in mind, feel free to ask and I\u2019ll be glad to help!",
+        "topic": "sample response"
+      }
+    },
+    "metadata": {
+      "agent_name": "Chat Agent",
+      "timestamp": "2024-06-13T03:38:11Z"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "agent_name": "Chat Agent",
+  "agent_id": "698a720e2b84b796d8c37f48",
+  "test_message": "Hi there! What can you help me with today?",
+  "expected_purpose": "Conversational assistant that responds to user messages in a helpful, friendly manner",
+  "timestamp": "2026-02-09T23:48:09.892772",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "summary": "Offered general assistance and outlined support capabilities.",
+      "data": {
+        "message": "Hello! I can help answer questions, provide information on a wide range of topics, assist with research, or just have a friendly chat. Let me know what you need help with today!",
+        "topic": "general assistance"
+      }
+    },
+    "metadata": {
+      "agent_name": "Chat Agent",
+      "timestamp": "2023-06-13T16:37:00Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"summary\": \"Offered general assistance and outlined support capabilities.\",\n    \"data\": {\n      \"message\": \"Hello! I can help answer questions, provide information on a wide range of topics, assist with research, or just have a friendly chat. Let me know what you need help with today!\",\n      \"topic\": \"general assistance\"\n    }\n  },\n  \"metadata\": {\"agent_name\": \"Chat Agent\", \"timestamp\": \"2023-06-13T16:37:00Z\"}\n}"
+}
